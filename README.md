@@ -1,45 +1,22 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=820&height=90&lines=AI+Agent+Builder+%7C+Full-stack+Developer;Building+practical+LLM+tools+and+automation+systems" alt="Typing SVG" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=NewAmorend&style=flat-square&color=58A6FF&label=Profile+Views" alt="Profile Views" />
-
-</div>
-
-## Hi, I'm NewAmorend
-
-I build practical tools around AI agents, RAG, automation, and full-stack developer workflows.
-
-Currently studying at XMUM and exploring how LLM systems can move from demos into reliable products.
-
-- Focus: Agentic AI, RAG systems, workflow automation, full-stack apps
-- Stack: Python, TypeScript, React, Next.js, FastAPI
-- Interest: AI evaluation, research agents, data-driven tools
-- Goal: Build useful AI products that are understandable, reliable, and easy to use
-
-## Toolbox
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<h1 align="center">Hi, I'm Amorend</h1>
+<p align="center">
+  <strong>Agent systems &nbsp;·&nbsp; Evaluation &nbsp;·&nbsp; LLM inference</strong><br>
+  <sub>Software Engineering at Xiamen University &nbsp; / &nbsp; <a href="https://amorend.top/">amorend.top ↗</a></sub>
 </p>
 
+I build personal agents. When a run goes wrong, I want to find the first decision that sent it off course and turn it into a test I can run again.
 
-## Connect
+**Now at Converge AI** · I work on how personal agents handle background tasks, recover from interruptions, and learn from human feedback.
 
-<p>
-  <a href="https://github.com/NewAmorend">
-    <img src="https://img.shields.io/badge/GitHub-NewAmorend-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://Amorend.top">
-    <img src="https://img.shields.io/badge/Website-Amorend.top-58A6FF?style=flat-square&logo=vercel&logoColor=white" alt="Website" />
-  </a>
-</p>
+**Previously at ByteDance** · I worked on coding agents and built evaluations that checked whether generated web apps ran, looked right, and responded to user input.
+
+### Selected projects
+
+| Project | What you can do with it |
+| --- | --- |
+| [**trace-agent**](https://github.com/NewAmorend/trace-agent) | Inspect a Codex session step by step, flag likely failure points, and compare runs in batch reports. [Roadmap ↗](https://github.com/NewAmorend/trace-agent/issues/1) |
+| [**douyin-skills-pack**](https://github.com/NewAmorend/douyin-skills-pack) | Turn AI news sources into illustrated posts for Douyin using a set of reusable agent skills. |
+
+### A question I'm exploring
+
+When an agent pauses for a tool call, **how long should the inference server keep its KV cache?** Keeping it saves work when the agent returns, but ties up memory that other requests could use.
