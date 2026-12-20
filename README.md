@@ -10,13 +10,6 @@ I build personal agents. When a run goes wrong, I want to find the first decisio
 
 **Previously at ByteDance** · I worked on coding agents and built evaluations that checked whether generated web apps ran, looked right, and responded to user input.
 
-### Selected projects
-
-| Project | What you can do with it |
-| --- | --- |
-| [**trace-agent**](https://github.com/NewAmorend/trace-agent) | Inspect a Codex session step by step, flag likely failure points, and compare runs in batch reports. [Roadmap ↗](https://github.com/NewAmorend/trace-agent/issues/1) |
-| [**douyin-skills-pack**](https://github.com/NewAmorend/douyin-skills-pack) | Turn AI news sources into illustrated posts for Douyin using a set of reusable agent skills. |
-
 ### A question I'm exploring
 
 When an agent pauses for a tool call, **how long should the inference server keep its KV cache?** Keeping it saves work when the agent returns, but ties up memory that other requests could use.
