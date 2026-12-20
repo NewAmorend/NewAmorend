@@ -6,11 +6,11 @@
 
 I build personal agents. When a run goes wrong, I want to find the first decision that sent it off course and turn it into a test I can run again.
 
-### Past internships
+### Experience
 
-**Converge AI** · I worked on how personal agents handle background tasks, recover from interruptions, and learn from human feedback.
+**Ubiquant** · As a Quantitative Development Intern, I work on how personal agents handle background tasks, recover from interruptions, and learn from human feedback.
 
-**ByteDance** · I worked on coding agents and built evaluations that checked whether generated web apps ran, looked right, and responded to user input.
+**ByteDance** · I previously worked on coding agents and built evaluations that checked whether generated web apps ran, looked right, and responded to user input.
 
 ### A question I'm exploring
 
