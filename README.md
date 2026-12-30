@@ -6,6 +6,5 @@ AI belongs in the hands of the public.
 
 * Now: Ubiquant
 * Prev: ByteDance
-* OSS: orca · harbor
 
 > [amorend.top](https://amorend.top/)
